@@ -62,9 +62,9 @@ This is a feature of kw plugin.
 
 You can make alias name of link word by separate '|'.
 
-    [tDiary](http://www.tdiary.org/)
-    [this file](../files/foo.txt)
-    [bar](foo:KeyWord)
+    [[tDiary|http://www.tdiary.org/]]
+    [[this file|../files/foo.txt]]
+    [[bar|foo:KeyWord]]
 
 In this case, if the URL part is like a tDiary's anchor
 (ex. 20030125#p03), it expand to my plugin but not kw plugin.
