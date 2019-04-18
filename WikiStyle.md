@@ -33,8 +33,8 @@ All other markups are ignore.
 
 ## Lists
 
-Starts with '*' means lists. And starts with '#' is numbered lists.
-You can increase nests by '**', '***' and '****'.
+Starts with '`*`' means lists. And starts with '`#`' is numbered lists.
+You can increase nests by '`**`', '`***`' and '`****`'.
 
 ## Blockquote
 
