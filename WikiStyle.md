@@ -76,7 +76,7 @@ And alone URL will become to a link.
 Two or three single-quote makes Emphasis.
 
     Two single-quote makes ''EMPHASUS'', it means <em>.
-    Three single-quote makes **STRONG**, it means <strong>.
+    Three single-quote makes '''STRONG''', it means <strong>.
 
 ## Deleted line
 
